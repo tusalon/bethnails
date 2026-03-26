@@ -1,20 +1,20 @@
 {
-  "name": "Alys Salón",
-  "short_name": "Alys",
+  "name": "Beth nails",
+  "short_name": "Beth",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/alyssalon/",
-  "scope": "/alyssalon/",
+  "start_url": "/bethnails/",
+  "scope": "/bethnails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/alyssalon/icons/icon-192x192.png",
+      "src": "/bethnails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/alyssalon/icons/icon-512x512.png",
+      "src": "/bethnails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

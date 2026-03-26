@@ -1,22 +1,22 @@
-// sw.js - Service Worker para Alys Salón
+// sw.js - Service Worker para Beth nails
 
-const CACHE_NAME = 'alyssalon-v1';
+const CACHE_NAME = 'bethnails-v1';
 const urlsToCache = [
-  '/alyssalon/',
-  '/alyssalon/index.html',
-  '/alyssalon/admin.html',
-  '/alyssalon/admin-login.html',
-  '/alyssalon/setup-wizard.html',
-  '/alyssalon/editar-negocio.html',
-  '/alyssalon/manifest.json',
-  '/alyssalon/icons/icon-72x72.png',
-  '/alyssalon/icons/icon-96x96.png',
-  '/alyssalon/icons/icon-128x128.png',
-  '/alyssalon/icons/icon-144x144.png',
-  '/alyssalon/icons/icon-152x152.png',
-  '/alyssalon/icons/icon-192x192.png',
-  '/alyssalon/icons/icon-384x384.png',
-  '/alyssalon/icons/icon-512x512.png'
+  '/bethnails/',
+  '/bethnails/index.html',
+  '/bethnails/admin.html',
+  '/bethnails/admin-login.html',
+  '/bethnails/setup-wizard.html',
+  '/bethnails/editar-negocio.html',
+  '/bethnails/manifest.json',
+  '/bethnails/icons/icon-72x72.png',
+  '/bethnails/icons/icon-96x96.png',
+  '/bethnails/icons/icon-128x128.png',
+  '/bethnails/icons/icon-144x144.png',
+  '/bethnails/icons/icon-152x152.png',
+  '/bethnails/icons/icon-192x192.png',
+  '/bethnails/icons/icon-384x384.png',
+  '/bethnails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/alyssalon/icons/icon-192x192.png');
+            return caches.match('/bethnails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para Alys Salón');
+console.log('✅ Service Worker configurado para Beth nails');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);
